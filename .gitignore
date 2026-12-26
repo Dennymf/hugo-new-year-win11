@@ -1,0 +1,11 @@
+/out/
+*.img
+*.bin
+*.iso
+*.lnk
+*.zip
+*.exe
+Scores.ini
+/Game/
+/Play/
+
